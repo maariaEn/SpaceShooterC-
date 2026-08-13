@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="assets\asteroid.png" />
+    <None Remove="assets\boss.png" />
+    <None Remove="assets\explosion.png" />
+    <None Remove="assets\laser.png" />
+    <None Remove="assets\ship.png" />
+    <None Remove="assets\spacebackground.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="assets\asteroid.png" />
+    <Resource Include="assets\boss.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\explosion.png">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="assets\laser.png" />
+    <Resource Include="assets\ship.png" />
+    <Resource Include="assets\spacebackground.jpg" />
+  </ItemGroup>
+
+</Project>

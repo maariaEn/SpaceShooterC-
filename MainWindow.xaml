@@ -1,0 +1,23 @@
+﻿<Window x:Class="SpaceShooterWPF4B.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:SpaceShooterWPF4B"
+        mc:Ignorable="d"
+        Title="Space Shooter" Height="475" Width="800" ResizeMode="NoResize" KeyUp="Window_KeyUp" KeyDown="Window_KeyDown">
+
+    <Canvas x:Name="gameCanvas">
+        <Canvas.Background>
+            <ImageBrush ImageSource="./assets/spacebackground.jpg"/>
+        </Canvas.Background>
+        <Image x:Name="playerShip" Source="./assets/ship.png" Canvas.Left="375" Canvas.Top="350" Width="50" Height="50"/>
+        <Rectangle Fill="DimGray" Width="800" Height="30" HorizontalAlignment="Center" Canvas.Top="404" VerticalAlignment="Top"></Rectangle>
+        <Label x:Name="LabelPoints" Content="Points: 000" HorizontalAlignment="Left" VerticalAlignment="Center" FontSize="15" FontFamily="Courier New" Foreground="LightGray" Canvas.Left="44" Canvas.Top="407"/>
+        <Label x:Name="LabelHealth" Content="Health: 3" FontSize="15" FontFamily="Courier New" Foreground="LightGray" Canvas.Left="649" Canvas.Top="406" HorizontalAlignment="Left" VerticalAlignment="Center" RenderTransformOrigin="0.287,0.536"/>
+        <Label x:Name="LabelOver" Content="GAME OVER" FontSize="130"   FontWeight="Bold" FontFamily="Courier New" Foreground="GhostWhite" Canvas.Left="44" Canvas.Top="139" HorizontalAlignment="Left" VerticalAlignment="Top" RenderTransformOrigin="0.287,0.536"/>
+        <Rectangle Fill="Gray" Width="138" Height="22" HorizontalAlignment="Center" Canvas.Top="408" VerticalAlignment="Top" Canvas.Left="331"></Rectangle>
+        <Label x:Name="LabelBoss" Content="D A N G E R" FontWeight="Bold" FontSize="20" FontFamily="Courier New" Foreground="Red" Canvas.Left="328" Canvas.Top="404" HorizontalAlignment="Center" VerticalAlignment="Top" Width="144"/>
+        <Label x:Name="LabelWave" Content="WAVE 1" FontSize="20" FontFamily="Courier New" Foreground="GhostWhite" Canvas.Left="360" Canvas.Top="405" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+    </Canvas>
+</Window>
